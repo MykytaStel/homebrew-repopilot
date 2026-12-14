@@ -1,6 +1,6 @@
 # Template used by the release workflow to auto-update the Homebrew tap.
-# 0.30.0, 5079c32fb95095862dd4ed1263f632e5d6dffd0054e134dbf1262b68d87d5dc1, c19310054e3da4e0cc1af5bea13cb37a87b59e3b11fa0d2921d8f718a78f4d63, 81028aa6e622fd01242a07664408afc8fabfdbbcecf945090a51682b8ac60981,
-# fb44925f7039443fbd5ba5fe8082daf9796e2ecc0b3151df0d2eadfdd2c9199f are replaced by the update-homebrew-tap CI job.
+# 0.30.1, b8d80d2a51f561dbe6c77b6caae34d9e023202fef0a7c1a6bba03f99c9610c1e, e71dd1b48911a4d6a4b158f30e5e3572a5eb567d1194a181936d4fc5f41ecb35, 4e4011f4d96b1cb9e2979d388f5ee232bd6f714a9bc1903d1414dbb18205c928,
+# 990c71b1429423c9909bd4935fe30ab0d90a8dccb1b35b8b10e67513970b7fd4 are replaced by the update-homebrew-tap CI job.
 #
 # Manual setup (one-time):
 #   1. Create repo MykytaStel/homebrew-repopilot with a Formula/ directory.
@@ -14,28 +14,28 @@
 class Repopilot < Formula
   desc "Local-first CLI for reviewing Git changes before merge"
   homepage "https://github.com/MykytaStel/repopilot"
-  version "0.30.0"
+  version "0.30.1"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/MykytaStel/repopilot/releases/download/v#{version}/repopilot-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "5079c32fb95095862dd4ed1263f632e5d6dffd0054e134dbf1262b68d87d5dc1"
+      sha256 "b8d80d2a51f561dbe6c77b6caae34d9e023202fef0a7c1a6bba03f99c9610c1e"
     end
     on_intel do
       url "https://github.com/MykytaStel/repopilot/releases/download/v#{version}/repopilot-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "c19310054e3da4e0cc1af5bea13cb37a87b59e3b11fa0d2921d8f718a78f4d63"
+      sha256 "e71dd1b48911a4d6a4b158f30e5e3572a5eb567d1194a181936d4fc5f41ecb35"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/MykytaStel/repopilot/releases/download/v#{version}/repopilot-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "81028aa6e622fd01242a07664408afc8fabfdbbcecf945090a51682b8ac60981"
+      sha256 "4e4011f4d96b1cb9e2979d388f5ee232bd6f714a9bc1903d1414dbb18205c928"
     end
     on_intel do
       url "https://github.com/MykytaStel/repopilot/releases/download/v#{version}/repopilot-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fb44925f7039443fbd5ba5fe8082daf9796e2ecc0b3151df0d2eadfdd2c9199f"
+      sha256 "990c71b1429423c9909bd4935fe30ab0d90a8dccb1b35b8b10e67513970b7fd4"
     end
   end
 
